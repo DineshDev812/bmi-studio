@@ -1,37 +1,58 @@
 # BMI Studio
 
-BMI Studio is a thoughtful, responsive BMI calculator and wellness dashboard. It offers a simple adult BMI screening reference, private local history, a trend chart, and general wellness context in a polished dark or light interface.
+BMI Studio is a responsive, browser-based BMI calculator and wellness dashboard built with React and Vite. It provides an adult BMI screening reference, optional check-in history, and supportive context in dark and light themes. Measurements remain in the browser's LocalStorage; the app has no backend or account service.
 
 ## Features
 
-- Empty-by-default metric and imperial measurement entry with accurate unit conversion and validation
-- Inline BMI result gauge, category, adult reference range, and height-based weight range
-- Selectable healthy-weight reference target with a visual current-weight position and difference
-- Supportive recommendations and a flexible weekly nutrition, movement, strength, hydration, and sleep plan
-- BMI and weight history saved explicitly to browser LocalStorage, with delete and clear controls
-- Responsive BMI and weight trend charts with honest empty states when no measurements are saved
-- General health insights and screening-measure context, including age-appropriate guidance for people under 20
-- Dark and light themes, mobile navigation, inline validation, and toast feedback
+- Metric and imperial height and weight entry, conversion, validation, and BMI calculation
+- BMI category, result gauge, adult reference range, and height-based healthy-weight context
+- Optional age-aware guidance for users under 20
+- Explicitly saved BMI and weight history with trend charts, delete, and clear controls
+- Selectable healthy-weight reference targets and supportive recommendations
+- Dark and light themes, responsive navigation, empty states, and inline feedback
+- On-demand loading for charting code
 
-## Technology
+## Technologies
 
-React, Vite, JavaScript, Tailwind CSS, Framer Motion, Lucide React, and Recharts.
+- React 18 and JavaScript
+- Vite 6
+- Tailwind CSS 3 and custom CSS
+- Recharts, Framer Motion, and Lucide React
+- pnpm
 
-## Run locally
+## Local setup
 
-Requires Node.js and npm.
+Requires Node.js and pnpm. From the project directory, install dependencies and start Vite:
 
 ```sh
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
-Create a production build with `npm run build`, then preview it with `npm run preview`.
+Open the local URL printed by Vite. No environment variables are required.
 
-## Screenshots
+## Production build
 
-Screenshots can be added here.
+Build the static production site and optionally serve the generated files locally:
+
+```sh
+pnpm run build
+pnpm run preview
+```
+
+Vite writes the deployable site to `dist/`.
+
+## Deploy to Vercel
+
+1. Push the reviewed project changes to the GitHub repository when you are ready to deploy.
+2. In Vercel, choose **Add New → Project** and import `DineshDev812/bmi-studio`.
+3. Confirm the project root is the repository root and the framework preset is **Vite**.
+4. Set the install command to `pnpm install`, the build command to `pnpm run build`, and the output directory to `dist`.
+5. Leave environment variables empty; this project does not require any.
+6. Choose **Deploy**. Vercel will build the static app and provide a deployment URL.
+
+The application uses only the root URL and client-side dashboard state, so it does not require a custom SPA rewrite configuration. Static assets use Vite's default root base path.
 
 ## Privacy and health context
 
-Measurements are stored in browser LocalStorage on this device. BMI is a screening measure, not a diagnosis. Adult BMI categories should not be used for people under 20; BMI-for-age assessment is needed.
+Saved measurements and theme preference are stored in LocalStorage in the current browser. BMI is a screening measure, not a diagnosis. Adult BMI categories are not intended for people under 20; an age-specific BMI-for-age assessment is needed.
