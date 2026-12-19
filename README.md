@@ -1,6 +1,12 @@
 # BMI Studio
 
-BMI Studio is a responsive, browser-based BMI calculator and wellness dashboard built with React and Vite. It provides an adult BMI screening reference, optional check-in history, and supportive context in dark and light themes. Measurements remain in the browser's LocalStorage; the app has no backend or account service.
+BMI Studio is a responsive, browser-based BMI calculator and wellness dashboard built with React, Vite, and JavaScript. It provides an adult BMI screening reference, optional check-in history, and supportive context in dark and light themes. Measurements remain in the browser's LocalStorage; the app has no backend or account service.
+
+## Live Demo
+
+[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?logo=vercel)](https://bmi-studio.vercel.app/)
+
+Visit [bmi-studio.vercel.app](https://bmi-studio.vercel.app/) to try BMI Studio.
 
 ## Features
 
