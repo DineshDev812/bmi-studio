@@ -4,11 +4,13 @@ BMI Studio is a thoughtful, responsive BMI calculator and wellness dashboard. It
 
 ## Features
 
-- Metric and imperial measurement entry with conversion
-- BMI result gauge, category, and estimated adult healthy weight range
-- BMI history saved in browser LocalStorage, with delete and clear controls
-- Responsive BMI trend chart and empty states
-- General health insights and screening-measure context, including guidance for people under 20
+- Empty-by-default metric and imperial measurement entry with accurate unit conversion and validation
+- Inline BMI result gauge, category, adult reference range, and height-based weight range
+- Selectable healthy-weight reference target with a visual current-weight position and difference
+- Supportive recommendations and a flexible weekly nutrition, movement, strength, hydration, and sleep plan
+- BMI and weight history saved explicitly to browser LocalStorage, with delete and clear controls
+- Responsive BMI and weight trend charts with honest empty states when no measurements are saved
+- General health insights and screening-measure context, including age-appropriate guidance for people under 20
 - Dark and light themes, mobile navigation, inline validation, and toast feedback
 
 ## Technology

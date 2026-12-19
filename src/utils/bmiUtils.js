@@ -1,4 +1,4 @@
-export const categoryFor = (bmi) => bmi < 18.5 ? 'Underweight' : bmi < 25 ? 'Healthy range' : bmi < 30 ? 'Overweight' : 'Obesity';
+export const categoryFor = (bmi) => bmi < 18.5 ? 'Underweight' : bmi < 25 ? 'Normal weight' : bmi < 30 ? 'Overweight' : 'Obesity';
 export const calculateBMI = (weightKg, heightCm) => +(weightKg / ((heightCm / 100) ** 2)).toFixed(1);
 export const toMetric = ({ unit, kg, lb, cm, ft, inch }) => ({
   weightKg: unit === 'metric' ? Number(kg) : Number(lb) * 0.45359237,
